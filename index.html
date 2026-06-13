@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Turismo en PARAGUAY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Feria de Turismo en Paraguay</h1>
+    <p>ESTUDIANTES JMV</p>
+</header>
+
+<nav class="menu">
+    <a href="#inicio">Inicio</a> | 
+    <a href="#destinos">Destinos</a> | 
+    <a href="#ofertas">Ofertas</a> | 
+    <a href="#experiencias">Experiencias</a>
+</nav>
+
+<main>
+    <!-- SECCIÓN INICIO -->
+    <section id="inicio">
+        <h2>Inicio</h2>
+        <p>¡Bienvenidos a Paraguay! El corazón de Sudamérica te espera con su rica cultura, asombrosa naturaleza y la hospitalidad única de su gente. Descubre un destino auténtico y lleno de magia.</p>
+        <img src="img/portada.jpg" alt="Feria de Turismo Paraguay" width="100%" style="max-width:800px; height:auto;">
+    </section>
+
+    <hr>
+
+    <!-- SECCIÓN DESTINOS -->
+    <section id="destinos">
+        <h2>Destinos Imperdibles</h2>
+        <p>Ven y descubre ciudades hermosas, monumentos históricos y maravillas naturales:</p>
+        
+        <ul>
+            <li>
+                <strong>Asunción:</strong> La capital, donde la historia colonial se mezcla con la modernidad.
+                <br>
+                <img src="img/asuncion.jpg" alt="Asunción, Paraguay" width="100%" style="max-width:400px; height:auto; margin-top: 10px;">
+            </li>
+            <br>
+            <li>
+                <strong>Encarnación y Ruinas Jesuíticas:</strong> Playas a orillas del río Paraná y patrimonio de la humanidad.
+                <br>
+                <img src="img/encarnacion.jpg" alt="Ruinas Jesuíticas en Paraguay" width="100%" style="max-width:400px; height:auto; margin-top: 10px;">
+            </li>
+            <br>
+            <li>
+                <strong>Naturaleza y Saltos:</strong> Explora la imponente vegetación y los saltos de agua del país.
+                <br>
+                <img src="img/naturaleza.jpg" alt="Naturaleza de Paraguay" width="100%" style="max-width:400px; height:auto; margin-top: 10px;">
+            </li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- SECCIÓN OFERTAS -->
+    <section id="ofertas">
+        <h2>Ofertas Especiales</h2>
+        <p>¡Variedad de descuentos para tu próximo viaje! :o</p>
+        <ul>
+            <li><strong>Paquete Aventura:</strong> 20% de descuento en tours por los Saltos del Monday.</li>
+            <li><strong>Ruta de la Caña y Tereré:</strong> Descuento grupal para estudiantes.</li>
+            <li><strong>Alojamiento:</strong> Reserva 3 noches en Encarnación y paga solo 2.</li>
+        </ul>
+    </section>
+
+    <hr>
+
+    <!-- SECCIÓN EXPERIENCIAS -->
+    <section id="experiencias">
+        <h2>Experiencias de Viajeros</h2>
+        <p>Vive momentos especiales y comparte recuerdos inolvidables:</p>
+        <blockquote>
+            <p>"La visita a las misiones jesuíticas fue como viajar en el tiempo. ¡Y la comida es espectacular, no se pierdan la sopa paraguaya!"</p>
+            <cite>– Juan P., Turista mochilero</cite>
+        </blockquote>
+
+        <br>
+        <h3>Déjanos tu Opinión</h3>
+        <p>¿Has visitado Paraguay o planeas hacerlo pronto? ¡Queremos saber qué opinas!</p>
+        
+        <!-- Formulario de opiniones -->
+        <form action="#" method="POST">
+            <div>
+                <label for="nombre">Nombre completo:</label><br>
+                <input type="text" id="nombre" name="nombre" placeholder="Ej. María López" required>
+            </div>
+            
+            <br>
+            
+            <div>
+                <label for="correo">Correo electrónico:</label><br>
+                <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+            </div>
+            
+            <br>
+            
+            <div>
+                <label for="puntuacion">¿Cómo calificarías tu experiencia?</label><br>
+                <select id="puntuacion" name="puntuacion">
+                    <option value="5">⭐⭐⭐⭐⭐ Excelente</option>
+                    <option value="4">⭐⭐⭐⭐ Muy buena</option>
+                    <option value="3">⭐⭐⭐ Buena</option>
+                    <option value="2">⭐⭐ Regular</option>
+                    <option value="1">⭐ Mala</option>
+                </select>
+            </div>
+            
+            <br>
+            
+            <div>
+                <label for="comentario">Tu opinión:</label><br>
+                <textarea id="comentario" name="comentario" rows="5" cols="40" placeholder="Escribe aquí tus comentarios, sugerencias o lo que más te gustó..." required></textarea>
+            </div>
+            
+            <br>
+            
+            <div>
+                <button type="submit">Enviar Opinión</button>
+                <button type="reset">Limpiar formulario</button>
+            </div>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 - Proyecto Escolar JMV. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>

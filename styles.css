@@ -1,0 +1,230 @@
+:root { 
+    --color-principal: #FF0000;
+    --color-secundario: #FFFFFF;
+    --color-acento: #0000FF;
+    --color-fondo: #FFFFFF;
+    --color-texto: #000000;
+    --color-texto-suave: #808080;
+    --color-blanco: #FFFFFF;
+    --color-oscuro: #000000;
+    --color-suave: #916a91;
+    --color-fuerte: #FF00FF;
+    
+    /* VARIABLES REQUERIDAS (Corregido: Añadidas para que funcionen en el código) */
+    --transicion: all 0.3s ease;
+    --radio-grande: 24px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: "Segoe UI", Arial, Helvetica, sans-serif; 
+    color: var(--color-texto);
+    line-height: 1.7; 
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--color-fondo), #f0f0f0); 
+}
+
+header {
+    min-height: 70vh;
+    padding: 80px 25px; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--color-blanco);
+    background: linear-gradient(135deg, rgb(241, 11, 11), rgb(180, 5, 5));
+    overflow: hidden;
+    background-attachment: fixed;
+}
+
+header h1 {
+    font-size: clamp(2.5rem, 6vw, 5rem); 
+    font-weight: 900;
+    letter-spacing: -2px;
+    margin-bottom: 22px;
+    text-shadow: 0 8px 25px rgb(5, 5, 5);
+    text-align: center;
+}
+
+header p {
+    max-width: 600px; 
+    font-size: clamp(1rem, 2vw, 1.25rem); 
+    color: #FFFFFF;
+    text-align: center; 
+}
+
+/* MENÚ DE NAVEGACIÓN (Corregido: Se adaptó para enlaces directos en lugar de enlaces dentro de ul) */
+.menu {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid #39163a;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    display: inline-block;
+    padding: 12px 18px;
+    border-radius: 999px;
+    color: var(--color-oscuro); /* Corregido para que se lea sobre el fondo blanco */
+    font-weight: 700;
+    text-decoration: none;
+    transition: var(--transicion);
+}
+
+.menu a:hover {
+    background: linear-gradient(135deg, var(--color-suave), var(--color-fuerte));
+    color: var(--color-blanco);
+}
+
+/* CONTENEDOR PRINCIPAL */
+main {
+    width: min(92%, 1150px); /* Corregido: Faltaba una coma entre el porcentaje y los píxeles */
+    margin: 50px auto;
+}
+
+/* SECCIONES */
+section {
+    margin-bottom: 80px;
+    padding: 42px;
+    background: #ffffff;
+    border: 1px solid var(--color-acento);
+    border-radius: var(--radio-grande);
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05); /* Corregido: Variable de color no válida para sombras directamente */
+    transition: var(--transicion);
+    scroll-margin-top: 95px;
+}
+
+section:hover {
+    transform: translateY(-5px); /* Corregido: Era 'translateY' en lugar de 'translateV' y valor negativo para subir */
+    box-shadow: 0 15px 30px var(--color-texto-suave);
+}
+
+section h2 {
+    font-size: clamp(1.8rem, 3vw, 2.6rem); /* Corregido: Decía '3w' en vez de '3vw' */
+    color: var(--color-fuerte);
+    margin-bottom: 16px;
+    padding-left: 14px;
+    border-left: 6px solid var(--color-suave);
+    line-height: 1.2;
+}
+
+section p {
+    font-size: clamp(1.05rem, 2vw, 1.5rem);
+    color: var(--color-suave);
+    margin-bottom: 22px;
+}
+
+/* IMÁGENES DENTRO DE LA LISTA (UL / LI) */
+section ul {
+    list-style-position: inside;
+    margin-bottom: 20px;
+}
+
+section ul li {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+/* Estilos aplicados a tus imágenes usando la etiqueta img */
+section img {
+    margin-top: 25px;
+    width: 100%;
+    height: 450px;
+    object-fit: cover;
+    display: block;
+    border-radius: 22px;
+    box-shadow: 0 14px 35px rgba(0, 0, 0, 0.15); /* Corregido: El color transparente original no mostraba sombra */
+    transition: transform 0.5s ease;
+}
+
+section img:hover {
+    transform: scale(1.03);
+}
+
+/* FORMULARIO */
+form {
+    margin-top: 30px;
+    padding: 40px;
+    border-radius: 25px;
+    border: 1px solid var(--color-acento);
+    background: linear-gradient(135deg, #0000FF, #4646b8); /* Corregido: Sintaxis de los paréntesis del gradiente */
+    box-shadow: inset 0 0 0 1px rgb(233, 231, 231);
+}
+
+form div {
+    margin-bottom: 20px; /* Corregido: Más espacio entre campos */
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    color: var(--color-blanco); /* Corregido: Cambiado a blanco para que resalte sobre el fondo azul */
+    font-weight: 800;
+}
+
+input, textarea, select {
+    width: 100%;
+    padding: 15px 17px;
+    font-size: 1rem;
+    color: var(--color-texto);
+    border-radius: 16px;
+    border: 2px solid #f0f0f0; /* Corregido: Faltaba la palabra 'solid' */
+    background: var(--color-blanco);
+    transition: var(--transicion);
+    outline: none;
+}
+
+input:focus, textarea:focus, select:focus {
+    border-color: var(--color-fuerte);
+}
+
+button {
+    border: none;
+    padding: 15px 35px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--color-acento), #ce620a);
+    color: var(--color-blanco);
+    font-size: 1rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+    transition: var(--transicion);
+    margin-right: 10px; /* Espacio entre el botón de Enviar y Limpiar */
+}
+
+button:hover {
+    transform: translateY(-4px); /* Corregido: 'translateY' en vez de 'translateV' */
+    box-shadow: 0 18px 35px rgba(228, 119, 30, 0.4);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: var(--color-oscuro);
+    color: var(--color-blanco);
+    margin-top: 50px;
+}
+
+    
